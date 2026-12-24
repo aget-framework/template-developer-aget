@@ -14,15 +14,24 @@ Thank you for your interest in contributing to the Template Developer AGET! This
 
 ### Clone and Setup
 
+Clone the repository:
+
 ```bash
-# Clone the repository
 git clone https://github.com/aget-framework/template-developer-aget.git
 cd template-developer-aget
+```
 
-# Install development dependencies (if needed)
-pip install pytest pyyaml
+Make a Python environment with the two packages the tests need:
 
-# Run tests to verify setup
+```bash
+python3 -m venv ~/.venvs/aget
+source ~/.venvs/aget/bin/activate
+python3 -m pip install pytest pyyaml
+```
+
+Run tests to verify setup:
+
+```bash
 python3 -m pytest tests/ -v
 ```
 
@@ -132,7 +141,6 @@ examples/your_pattern/
 Add your example to `scripts/validate_examples.sh`:
 
 ```bash
-# Validate your_pattern example
 run_example "your_pattern" "run_analysis.py"
 ```
 
@@ -171,14 +179,21 @@ Concrete usage examples.
 
 ### Run All Tests
 
+Run full test suite:
+
 ```bash
-# Run full test suite
 python3 -m pytest tests/ -v
+```
 
-# Run specific test file
+Run specific test file:
+
+```bash
 python3 -m pytest tests/test_developer_contract.py -v
+```
 
-# Run with coverage
+Run with coverage:
+
+```bash
 python3 -m pytest tests/ --cov=.aget/patterns --cov-report=term-missing
 ```
 

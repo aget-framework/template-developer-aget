@@ -2,7 +2,7 @@
 
 > Build, test, and review code with purpose-built development skills
 
-**Version**: v3.40.1 | **Archetype**: Developer | **Skills**: 42 installed; 29 required universal
+**Version**: v3.40.2 | **Archetype**: Developer | **Skills**: 42 installed; 29 required universal
 
 ---
 
@@ -64,29 +64,38 @@ See: [`ontology/ONTOLOGY_developer.yaml`](ontology/ONTOLOGY_developer.yaml)
 
 ## Quick Start
 
+Once, a Python environment with the two packages the checks need:
+
 ```bash
-# 1. Clone the template
+python3 -m venv ~/.venvs/aget
+source ~/.venvs/aget/bin/activate
+python3 -m pip install pytest pyyaml
+```
+
+In every new terminal window, run the `source` line again first.
+
+Fetch the template:
+
+```bash
 git clone https://github.com/aget-framework/template-developer-aget.git my-dev-agent
 cd my-dev-agent
-
-# 2. Configure identity
-# Edit .aget/version.json:
-#   "agent_name": "my-dev-agent"
-#   "domain": "your-domain"
-
-# 3. Verify setup
-python3 -m pytest tests/ -v
-# Expected: All tests passing
 ```
+
+In `.aget/version.json`, change `"agent_name"` to `"my-dev-agent"` and keep every other line: the tests check them. Then test it:
+
+```bash
+python3 -m pytest tests/ -v
+```
+
+All tests should pass. Open your CLI agent from this same window and say "wake up".
 
 ### Try the Skills
 
-```bash
-# In Claude Code CLI
-/aget-run-tests          # Execute project tests
-/aget-lint-code          # Check code quality
-/aget-review-pr 42       # Review PR #42
-```
+In your CLI agent:
+
+- `/aget-run-tests`: Execute project tests
+- `/aget-lint-code`: Check code quality
+- `/aget-review-pr 42`: Review PR #42
 
 ---
 
@@ -118,7 +127,7 @@ Skills are provided by the template. Agents and rules directories are scaffolded
 
 | Attribute | Value |
 |-----------|-------|
-| **Framework** | [AGET v3.40.1](https://github.com/aget-framework/aget) |
+| **Framework** | [AGET v3.40.2](https://github.com/aget-framework/aget) |
 | **Archetype** | Developer |
 | **Skills** | 42 installed (29 required universal + 13 additional); see `.claude/skills/` |
 | **Ontology** | 10 concepts, 4 clusters |
@@ -146,4 +155,4 @@ Skills are provided by the template. Agents and rules directories are scaffolded
 
 **AGET Framework** | Apache 2.0 | [Issues](https://github.com/aget-framework/aget/issues)
 
-AGET version: 3.40.1
+AGET version: 3.40.2

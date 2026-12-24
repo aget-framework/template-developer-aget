@@ -1,6 +1,6 @@
 # D5: CONTEXT - Agent Relationships
 # Template: template-developer-aget
-# Version: 3.40.1
+# Version: 3.40.2
 
 relationships:
   managed_by:

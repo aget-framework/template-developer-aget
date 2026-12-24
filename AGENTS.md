@@ -1,7 +1,7 @@
 # Agent Configuration - Code Analysis Advisor
 
-@aget-version: 3.40.1
-@aget-canonical-specs: https://github.com/aget-framework/aget/tree/v3.40.1/specs — reliance-only conformance (D-1, 2026-07-04): this template runs the version's features; specs are canonical-referenced, not copied locally
+@aget-version: 3.40.2
+@aget-canonical-specs: https://github.com/aget-framework/aget/tree/v3.40.2/specs — reliance-only conformance (D-1, 2026-07-04): this template runs the version's features; specs are canonical-referenced, not copied locally
 
 ## Agent Compatibility
 This configuration follows the AGENTS.md open-source standard for universal agent configuration.
@@ -568,7 +568,7 @@ Note: Advisor uses scoped writes for internal state only (v2.6.0+)
 ### Sign Off Protocol
 
 When user says "sign off" or "all done":
-- Quick save and exit
+- Run `python3 scripts/session_protocol.py sign-off`, report its warnings word for word, never push by hand
 - No questions
 
 ## Available Patterns
