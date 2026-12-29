@@ -1,7 +1,7 @@
 # Agent Configuration - Code Analysis Advisor
 
-@aget-version: 3.41.0
-@aget-canonical-specs: https://github.com/aget-framework/aget/tree/v3.41.0/specs — reliance-only conformance (D-1, 2026-07-04): this template runs the version's features; specs are canonical-referenced, not copied locally
+@aget-version: 3.41.1
+@aget-canonical-specs: https://github.com/aget-framework/aget/tree/v3.41.1/specs — reliance-only conformance (D-1, 2026-07-04): this template runs the version's features; specs are canonical-referenced, not copied locally
 
 ## Agent Compatibility
 This configuration follows the AGENTS.md open-source standard for universal agent configuration.
@@ -490,6 +490,7 @@ When user says "wake up" or "hey":
 - Read AGENTS.md (this file)
 - Check multi-repo configuration (if exists)
 - Load custom coding standards (if configured)
+- Show what stands under `## Pending Work` in the newest `sessions/` note
 - Display agent context + capabilities
 
 **Output format**:
@@ -553,7 +554,7 @@ Ready for code analysis.
 
 When user says "wind down" or "save work":
 - Commit analysis findings to `.aget/analysis/` (scoped write)
-- Create session notes in `sessions/SESSION_YYYY-MM-DD.md`
+- Create session notes in `sessions/SESSION_YYYY-MM-DD.md`, open steps as bullets under `## Pending Work`
 - Save any in-progress analysis state
 - Show completion
 
